@@ -1,0 +1,43 @@
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js dependencies
+node_modules/
+
+# Frontend build output
+frontend/dist/
+frontend/build/
+
+# SQL Server database files
+Data/*.mdf
+Data/*.ldf
+Data/*.ndf
+Data/*.bak
+
+# Database exports and backups
+*.sql.bak
+*.security-backup
+*.bak
+*.old
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
+backend/reset-admin-password.js
+frontend/customers-check.js
+# Temporary backup copies
+*.backup*
+# Local admin diagnostic scripts
+backend/check-admin-role.js
+backend/verify-admin-role.js

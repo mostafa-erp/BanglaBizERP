@@ -1,0 +1,1078 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.erp {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  min-height: 100vh;
+  background: #111827;
+  color: rgb(51, 13, 15);
+  padding: 24px 16px;
+}
+
+.sidebar h1 {
+  font-size: 22px;
+  margin: 0 0 30px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sidebar a {
+  padding: 12px 14px;
+  border-radius: 8px;
+  color: #d1d5db;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background: #2563eb;
+  color: white;
+}
+
+.main {
+  flex: 1;
+  padding: 25px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.topbar h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.topbar p {
+  margin: 6px 0 0;
+  color: #6b7280;
+}
+
+.user {
+  background: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.card span {
+  display: block;
+  color: #6b7280;
+  margin-bottom: 12px;
+}
+
+.card strong {
+  font-size: 24px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.panel {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  min-height: 300px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.panel h3 {
+  margin-top: 0;
+}
+
+.empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 220px;
+  color: #9ca3af;
+  border: 2px dashed #e5e7eb;
+  border-radius: 8px;
+}
+
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .erp {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* BanglaBizERP Professional Header Theme */
+.app-header {
+    background: #12345a;
+    color: #ffffff;
+    padding: 18px 28px;
+    border-bottom: 4px solid #2f80ed;
+}
+
+.brand-title {
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.brand-subtitle {
+    color: #dbeafe;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.main-nav .nav-link {
+    color: #ffffff;
+    background-color: #24496f;
+    transition: background-color 0.2s ease;
+}
+
+.main-nav .nav-link:hover {
+    color: #ffffff;
+    background-color: #3677c8;
+}
+
+.main-nav .nav-link.active {
+    color: #12345a;
+    background-color: #ffffff;
+    font-weight: 700;
+}
+
+/* BanglaBizERP Navigation Visibility Fix */
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.main-nav .nav-link {
+    display: inline-block;
+    padding: 10px 16px;
+    color: #1f2937;
+    background-color: #f3f4f6;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    visibility: visible;
+    opacity: 1;
+}
+
+.main-nav .nav-link:hover {
+    color: #ffffff;
+    background-color: #2563eb;
+}
+
+.main-nav .nav-link.active {
+    color: #ffffff;
+    background-color: #1d4ed8;
+}
+
+
+/* BanglaBizERP Full-Width Layout */
+html,
+body,
+#root {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.app-header {
+    width: 100%;
+    margin: 0;
+}
+
+.main-content {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 24px;
+}
+
+
+/* Dashboard Heading Visibility Fix */
+.main-content h1 {
+    color: #af7b19;
+    background-color: #2563eb;
+    font-size: 28px;
+    font-weight: 700;
+    opacity: 1;
+    visibility: visible;
+}
+
+
+/* ===================================
+   BanglaBizERP Professional ERP Shell
+   =================================== */
+
+.erp-layout {
+    display: flex;
+    min-height: 100vh;
+    width: 100%;
+    background: #f3f6fb;
+}
+
+.erp-sidebar {
+    width: 255px;
+    min-width: 255px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #111827;
+    color: #f9fafb;
+    padding: 22px 14px;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 4px 8px 24px;
+    border-bottom: 1px solid #374151;
+}
+
+.sidebar-brand-icon {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    background: #2563eb;
+    color: white;
+    border-radius: 10px;
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.sidebar-brand-title {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.sidebar-brand-subtitle {
+    margin-top: 5px;
+    color: #9ca3af;
+    font-size: 11px;
+}
+
+.sidebar-section-label {
+    margin: 25px 10px 10px;
+    color: #9ca3af;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 12px 13px;
+    border-radius: 7px;
+    color: #d1d5db;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.sidebar-link:hover {
+    background: #263449;
+    color: #ffffff;
+}
+
+.sidebar-link.active {
+    background: #2563eb;
+    color: #ffffff;
+    font-weight: 700;
+}
+
+.sidebar-icon {
+    width: 22px;
+    text-align: center;
+    flex-shrink: 0;
+    font-size: 18px;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    padding: 18px 10px 4px;
+    border-top: 1px solid #374151;
+}
+
+.sidebar-footer-title {
+    color: #e5e7eb;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.sidebar-footer-text {
+    margin-top: 5px;
+    color: #9ca3af;
+    font-size: 11px;
+}
+
+.erp-main {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    min-height: 100vh;
+}
+
+.erp-topbar {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 16px 28px;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.topbar-title {
+    color: #12345a;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.topbar-subtitle {
+    margin-top: 4px;
+    color: #6b7280;
+    font-size: 12px;
+}
+
+.topbar-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #475569;
+    font-size: 12px;
+}
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+    background: #16a34a;
+    border-radius: 50%;
+}
+
+.erp-content {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+    padding: 28px;
+}
+
+.erp-footer {
+    padding: 16px 28px;
+    border-top: 1px solid #e5e7eb;
+    color: #6b7280;
+    font-size: 12px;
+    background: #ffffff;
+}
+
+@media (max-width: 760px) {
+    .erp-layout {
+        flex-direction: column;
+    }
+
+    .erp-sidebar {
+        width: 100%;
+        min-width: 0;
+        min-height: auto;
+        padding: 14px;
+    }
+
+    .sidebar-footer {
+        display: none;
+    }
+
+    .sidebar-nav {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .sidebar-section-label {
+        margin-top: 16px;
+    }
+
+    .erp-topbar {
+        padding: 14px 18px;
+    }
+
+    .erp-content {
+        padding: 16px;
+    }
+}
+
+/* ==========================================
+   BanglaBizERP - Professional Sales Entry
+   ========================================== */
+
+.sales-page {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    color: #1f2937;
+}
+
+.sales-page .page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.sales-page .page-header h1 {
+    margin: 0;
+    color: #12345a;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.sales-page .page-subtitle {
+    margin: 7px 0 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.sales-page .sales-card {
+    width: 100%;
+    margin-bottom: 22px;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+}
+
+.sales-page .sales-card h2 {
+    margin: 0 0 22px;
+    padding-bottom: 14px;
+    color: #12345a;
+    font-size: 18px;
+    font-weight: 700;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+/* Invoice information fields */
+.sales-page .form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 24px;
+    width: 100%;
+}
+
+/* Product selection and quantity fields */
+.sales-page .product-entry-grid {
+    display: grid;
+    grid-template-columns: minmax(200px, 2fr) minmax(160px, 1.5fr)
+        minmax(90px, 0.7fr) minmax(130px, 1fr) auto;
+    align-items: end;
+    gap: 16px;
+    width: 100%;
+}
+
+/* Form controls inside Sales Entry */
+.sales-page label {
+    color: #475569;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.sales-page input,
+.sales-page select,
+.sales-page textarea {
+    width: 100%;
+    min-width: 0;
+    min-height: 42px;
+    margin-top: 7px;
+    padding: 10px 12px;
+    color: #1f2937;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font: inherit;
+    font-size: 14px;
+}
+
+.sales-page input:focus,
+.sales-page select:focus,
+.sales-page textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+.sales-page button {
+    min-height: 42px;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.sales-page .product-entry-grid button {
+    color: #ffffff;
+    background: #2563eb;
+    white-space: nowrap;
+}
+
+.sales-page .product-entry-grid button:hover {
+    background: #1d4ed8;
+}
+
+/* Sales details table */
+.sales-page .table-container {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.sales-page .sales-table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+    background: #ffffff;
+}
+
+.sales-page .sales-table th {
+    padding: 14px 16px;
+    color: #334155;
+    background: #f1f5f9;
+    border-bottom: 1px solid #cbd5e1;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.sales-page .sales-table td {
+    padding: 14px 16px;
+    color: #475569;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.sales-page .sales-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.sales-page .sales-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Invoice totals */
+.sales-page .totals-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 420px);
+    gap: 24px;
+    align-items: start;
+}
+
+.sales-page .totals-box {
+    padding: 20px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.sales-page .totals-box > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 10px 0;
+    color: #475569;
+    font-size: 14px;
+}
+
+.sales-page .totals-box > div:last-child {
+    margin-top: 8px;
+    padding-top: 16px;
+    color: #12345a;
+    border-top: 2px solid #cbd5e1;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+/* Save and post action */
+.sales-page .sales-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin: 4px 0 12px;
+}
+
+.sales-page .sales-actions button {
+    min-width: 190px;
+    min-height: 48px;
+    color: #ffffff;
+    background: #15803d;
+    font-size: 15px;
+}
+
+.sales-page .sales-actions button:hover {
+    background: #166534;
+}
+
+.sales-page .sales-actions button:disabled,
+.sales-page button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Messages */
+.sales-page .alert {
+    margin-bottom: 18px;
+    padding: 13px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.sales-page .alert-error {
+    color: #991b1b;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+}
+
+.sales-page .alert-success {
+    color: #166534;
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+}
+
+.sales-page .loading-box {
+    padding: 30px;
+    color: #64748b;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+/* Responsive layouts */
+@media (max-width: 1050px) {
+    .sales-page .product-entry-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .sales-page .totals-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 650px) {
+    .sales-page .sales-card {
+        padding: 16px;
+    }
+
+    .sales-page .page-header h1 {
+        font-size: 23px;
+    }
+
+    .sales-page .form-grid,
+    .sales-page .product-entry-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sales-page .sales-actions button {
+        width: 100%;
+    }
+}
+/* ===== BanglaBizERP Professional Invoice Printing ===== */
+@page {
+    size: A4 portrait;
+    margin: 12mm;
+}
+
+@media print {
+    html,
+    body,
+    #root {
+        width: 100% !important;
+        min-width: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+    }
+
+    body {
+        color: #111827 !important;
+        font-family: Arial, Helvetica, sans-serif !important;
+        font-size: 10pt !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .invoice-page {
+        display: block !important;
+        width: 100% !important;
+        max-width: none !important;
+        min-width: 0 !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+        box-shadow: none !important;
+    }
+
+    .invoice-page .invoice-print-area {
+        display: block !important;
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        border: none !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        background: #ffffff !important;
+        overflow: visible !important;
+    }
+
+    .invoice-page .invoice-print-area h1 {
+        margin: 0 0 4px !important;
+        text-align: left !important;
+        font-size: 22pt !important;
+        color: #12345a !important;
+    }
+
+    .invoice-page .invoice-print-area h2 {
+        margin: 0 0 18px !important;
+        padding-bottom: 8px !important;
+        text-align: left !important;
+        font-size: 14pt !important;
+        border-bottom: 2px solid #12345a !important;
+    }
+
+    .invoice-page .invoice-print-area > p {
+        margin: 6px 0 !important;
+        line-height: 1.4 !important;
+        font-size: 10pt !important;
+    }
+
+    .invoice-page .sales-table {
+        width: 100% !important;
+        min-width: 0 !important;
+        margin-top: 18px !important;
+        border-collapse: collapse !important;
+        table-layout: fixed !important;
+        page-break-inside: auto !important;
+    }
+
+    .invoice-page .sales-table thead {
+        display: table-header-group;
+    }
+
+    .invoice-page .sales-table tr {
+        page-break-inside: avoid !important;
+    }
+
+    .invoice-page .sales-table th,
+    .invoice-page .sales-table td {
+        padding: 7px 5px !important;
+        border: 1px solid #9ca3af !important;
+        color: #111827 !important;
+        font-size: 9pt !important;
+        line-height: 1.3 !important;
+        overflow-wrap: anywhere !important;
+        vertical-align: middle !important;
+    }
+
+    .invoice-page .sales-table th {
+        background: #e5e7eb !important;
+        font-weight: bold !important;
+        text-align: left !important;
+    }
+
+    /* Column widths */
+    .invoice-page .sales-table th:nth-child(1),
+    .invoice-page .sales-table td:nth-child(1) {
+        width: 7% !important;
+        text-align: left !important;
+    }
+
+    .invoice-page .sales-table th:nth-child(2),
+    .invoice-page .sales-table td:nth-child(2) {
+        width: 29% !important;
+    }
+
+    .invoice-page .sales-table th:nth-child(3),
+    .invoice-page .sales-table td:nth-child(3) {
+        width: 14% !important;
+    }
+
+    .invoice-page .sales-table th:nth-child(4),
+    .invoice-page .sales-table td:nth-child(4) {
+        width: 9% !important;
+        text-align: right !important;
+    }
+
+    .invoice-page .sales-table th:nth-child(5),
+    .invoice-page .sales-table td:nth-child(5),
+    .invoice-page .sales-table th:nth-child(6),
+    .invoice-page .sales-table td:nth-child(6) {
+        width: 20.5% !important;
+        text-align: right !important;
+    }
+
+    .invoice-page .totals-box {
+        width: 48% !important;
+        min-width: 0 !important;
+        margin: 18px 0 0 auto !important;
+        padding: 8px 12px !important;
+        border: 1px solid #d1d5db !important;
+        border-radius: 0 !important;
+        background: #ffffff !important;
+        box-sizing: border-box !important;
+        page-break-inside: avoid !important;
+    }
+
+    .invoice-page .totals-box p,
+    .invoice-page .totals-box h3 {
+        display: flex !important;
+        justify-content: space-between !important;
+        gap: 12px !important;
+        margin: 0 !important;
+        padding: 6px 0 !important;
+        font-size: 9.5pt !important;
+        line-height: 1.4 !important;
+        text-align: left !important;
+    }
+
+    .invoice-page .totals-box h3 {
+        margin-top: 4px !important;
+        padding-top: 9px !important;
+        border-top: 1px solid #9ca3af !important;
+        font-size: 12pt !important;
+    }
+
+    .invoice-page .invoice-actions {
+        display: none !important;
+    }
+
+    .invoice-page button {
+        display: none !important;
+    }
+
+    .invoice-page,
+    .invoice-page * {
+        box-shadow: none !important;
+    }
+}
+
+
+/* ===== BanglaBizERP Login Screen ===== */
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    background: #f1f5f9;
+    box-sizing: border-box;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 36px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.10);
+    box-sizing: border-box;
+}
+
+.login-card h1,
+.login-card h2 {
+    color: #0f172a;
+    text-align: center;
+    margin-top: 0;
+}
+
+.login-card form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.login-card label {
+    display: block;
+    color: #334155;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    box-sizing: border-box;
+    font-size: 15px;
+}
+
+.login-card input:focus {
+    outline: 2px solid #93c5fd;
+    border-color: #2563eb;
+}
+
+.login-card button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: none;
+    border-radius: 7px;
+    background: #1d4ed8;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.login-card button:hover {
+    background: #1e40af;
+}
+
+.login-card button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.login-card .login-error {
+    color: #b91c1c;
+    background: #fef2f2;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* ===== Sidebar User and Logout ===== */
+.sidebar-user {
+    margin-top: 18px;
+    padding: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.sidebar-user-name {
+    color: #ffffff;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.sidebar-user-role {
+    margin-top: 4px;
+    color: #cbd5e1;
+    font-size: 12px;
+}
+
+.sidebar-logout-button {
+    width: 100%;
+    padding: 10px 12px;
+    margin-top: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 7px;
+    background: transparent;
+    color: #ffffff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.sidebar-logout-button:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+/* ===== Sidebar Main Menu and Submenu Alignment ===== */
+.sidebar-section-label {
+    margin-left: 8px;
+    text-align: left;
+}
+
+.sidebar-nav .sidebar-link {
+    padding-left: 10px;
+}
+
+/* Slightly indent submenu items */
+.sidebar-nav .sidebar-link.submenu {
+    padding-left: 24px;
+}
