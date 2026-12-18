@@ -22,6 +22,7 @@ Data/*.bak
 *.security-backup
 *.bak
 *.old
+*.backup*
 
 # Logs
 *.log
@@ -34,10 +35,9 @@ Thumbs.db
 # IDE settings
 .vscode/
 .idea/
+
+# Local sensitive and diagnostic scripts
 backend/reset-admin-password.js
-frontend/customers-check.js
-# Temporary backup copies
-*.backup*
-# Local admin diagnostic scripts
 backend/check-admin-role.js
 backend/verify-admin-role.js
+frontend/customers-check.js
